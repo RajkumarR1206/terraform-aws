@@ -30,6 +30,38 @@ All resources are provisioned using Terraform.
 
 ---
 
+
+# Project Demo:
+
+The below resources were provisioned:
+
+1. Custom VPC:
+<img width="1359" height="548" alt="awsvpc" src="https://github.com/user-attachments/assets/c6ccd5fe-2150-4bc9-9bfe-e18523e5d406" />
+
+<img width="1344" height="567" alt="awsvpcinfo" src="https://github.com/user-attachments/assets/49714579-1450-4c88-ad3d-b1be72b7f4df" />
+
+2. Public subnet:
+<img width="1361" height="567" alt="awssubnet" src="https://github.com/user-attachments/assets/aa2cd430-5f53-44bd-9adb-43e80c6f939a" />
+
+3. Internet Gateway:
+<img width="1364" height="521" alt="internetgw" src="https://github.com/user-attachments/assets/c8c27141-29df-4697-8e5e-21773a2af376" />
+
+4. Route table:
+<img width="1355" height="578" alt="routetable" src="https://github.com/user-attachments/assets/e3e48363-7243-464f-9654-15d3dc270d6e" />
+
+5. Security Group:
+<img width="1365" height="569" alt="awssg" src="https://github.com/user-attachments/assets/d58376d1-da8f-44cd-bcee-16af4c089546" />
+
+6. EC2 Instance:
+<img width="1350" height="562" alt="ec2" src="https://github.com/user-attachments/assets/5b35595f-8f07-4d2f-b384-812638299026" />
+
+7. Nginx web server deployed:
+<img width="939" height="363" alt="terrsitedeploy" src="https://github.com/user-attachments/assets/776ab8db-093b-4755-a7dd-931d97d148a3" />
+
+
+----
+
+
 ## Project Structure
 
 ```
@@ -93,8 +125,6 @@ terraform-aws-webserver/
 git clone https://github.com/RajkumarR1206/terraform-aws.git
 cd terraform-aws
 ```
-
-*(Ensure the folder name matches your actual repository name.)*
 
 ---
 
